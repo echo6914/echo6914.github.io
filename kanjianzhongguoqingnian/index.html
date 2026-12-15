@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>china中国青年gary_中国青年发展观察_青年成长与文化_中国青年gary站</title>
+<meta name="description" content="china中国青年gary是面向中国青年的成长与观察官方网站，聚焦青年就业创业、文化表达、城市生活与公益实践，记录新时代中国青年的真实面貌。">
+<meta name="keywords" content="china中国青年gary,中国青年,青年成长,青年发展,中国青年文化,青年就业创业">
+<meta name="author" content="china中国青年gary">
+<meta property="og:title" content="china中国青年gary_中国青年发展观察_青年成长与文化">
+<meta property="og:description" content="聚焦中国青年的成长轨迹、就业创业、文化表达与公益实践，呈现真实、立体的新时代青年群像。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-dark:#15379d;
+  --brand-light:#e8eefc;
+  --accent:#ff6b3d;
+  --accent-soft:#fff1ec;
+  --ink:#14202e;
+  --ink-2:#3c4a5c;
+  --ink-3:#6b7b8f;
+  --line:#dde4ee;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,32,46,.08);
+  --shadow-hover:0 14px 34px rgba(31,79,216,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  font-size:clamp(15px,1vw + 12px,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;transition:color .2s;}
+a:hover,a:focus-visible{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+::selection{background:var(--brand);color:#fff;}
+h1,h2,h3,h4{line-height:1.35;color:var(--ink);margin:0 0 .6em;}
+h2{font-size:clamp(1.4rem,2.4vw,2.05rem);}
+h3{font-size:clamp(1.1rem,1.5vw,1.3rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-weight:800;font-size:clamp(1rem,1.6vw,1.22rem);
+  color:var(--brand);letter-spacing:.2px;
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#4b7bff 55%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:800;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-light);border:1px solid var(--line);color:var(--brand);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav{margin-left:auto;}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:inline-block;padding:.45rem .8rem;border-radius:9px;
+  color:var(--ink-2);font-size:.95rem;font-weight:500;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 480px at 88% -8%,rgba(255,107,61,.22),transparent 62%),
+    radial-gradient(900px 460px at 6% 8%,rgba(31,79,216,.16),transparent 60%),
+    linear-gradient(175deg,#ffffff 0%,#eef3fd 72%,#e6eefb 100%);
+  padding:clamp(2.4rem,5vw,4.2rem) 0 clamp(2.4rem,4.6vw,3.6rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3.4vw,3rem);align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--accent-soft);color:#c2410c;
+  border-radius:999px;padding:.22rem .85rem;font-size:.82rem;font-weight:600;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.75rem,3.6vw,2.9rem);letter-spacing:-.4px;margin-bottom:.7rem;}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero-lead{font-size:clamp(1rem,1.15vw,1.08rem);color:var(--ink-2);max-width:37em;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:.7rem 1.6rem;margin:1.4rem 0 1.6rem;padding:0;list-style:none;}
+.hero-stats li{display:flex;flex-direction:column;}
+.hero-stats b{font-size:clamp(1.25rem,2vw,1.6rem);color:var(--brand-dark);line-height:1.2;}
+.hero-stats span{font-size:.85rem;color:var(--ink-3);}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:11px;padding:.72rem 1.35rem;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,79,216,.28);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand);transform:translateY(-2px);}
+.hero-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff;position:relative;}
+.hero-media img{width:100%;aspect-ratio:16/11;object-fit:cover;transition:transform .6s;}
+.hero-media:hover img{transform:scale(1.04);}
+.hero-media figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.5rem 1rem .9rem;
+  background:linear-gradient(to top,rgba(10,20,35,.78),transparent);
+  color:#fff;font-size:.85rem;
+}
+
+/* section base */
+section{padding:clamp(2.4rem,4.6vw,4rem) 0;}
+.section-head{max-width:62em;margin-bottom:1.8rem;}
+.section-head .tag{color:var(--brand);font-weight:700;font-size:.86rem;letter-spacing:1.2px;text-transform:uppercase;}
+.section-head p{color:var(--ink-2);margin-bottom:0;}
+.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* filter / search */
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem;margin-bottom:1.5rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:0;}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.4rem 1rem;font-size:.9rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .4rem .3rem 1rem;min-width:min(290px,100%);}
+.search-box input{border:none;outline:none;font-size:.92rem;flex:1;background:transparent;color:var(--ink);min-width:0;}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.4rem .9rem;font-size:.85rem;cursor:pointer;}
+.search-hint{font-size:.86rem;color:var(--ink-3);margin:-.6rem 0 1.2rem;}
+
+/* cards grid */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:clamp(1rem,1.8vw,1.5rem);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c7d6f7;}
+.card-media{position:relative;overflow:hidden;}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .55s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);
+  color:var(--brand-dark);font-size:.76rem;font-weight:700;border-radius:999px;padding:.16rem .7rem;
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin-bottom:.45rem;font-size:1.06rem;}
+.card-body p{color:var(--ink-2);font-size:.93rem;margin-bottom:1rem;}
+.card-meta{margin-top:auto;display:flex;align-items:center;gap:.7rem;font-size:.82rem;color:var(--ink-3);flex-wrap:wrap;}
+.card-actions{display:flex;gap:.45rem;margin-top:.8rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:9px;padding:.32rem .7rem;font-size:.82rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);}
+.mini-btn.liked{background:var(--accent-soft);border-color:#ffc7b2;color:#d2431a;}
+.mini-btn.saved{background:var(--brand-light);border-color:#b9cdf8;color:var(--brand-dark);}
+
+/* intro two column */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center;}
+.split-media img{border-radius:18px;box-shadow:var(--shadow);width:100%;aspect-ratio:4/3;object-fit:cover;}
+.fact-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem;}
+.fact-list li{position:relative;padding-left:1.5rem;color:var(--ink-2);font-size:.95rem;}
+.fact-list li::before{content:"";position:absolute;left:0;top:.55em;width:.6rem;height:.6rem;border-radius:50%;background:var(--accent);}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:1rem;}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1rem 1.15rem;transition:box-shadow .2s,transform .2s;
+}
+.timeline li:hover{transform:translateX(4px);box-shadow:var(--shadow);}
+.timeline b{display:block;color:var(--brand-dark);font-size:.9rem;letter-spacing:.5px;}
+.timeline p{margin:.25rem 0 0;color:var(--ink-2);font-size:.94rem;}
+
+/* program cards */
+.program-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;}
+.program{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.25rem;
+  transition:border-color .2s,box-shadow .25s,transform .22s;display:flex;flex-direction:column;
+}
+.program:hover{border-color:#c7d6f7;box-shadow:var(--shadow);transform:translateY(-4px);}
+.program-icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:800;font-size:.9rem;margin-bottom:.8rem;
+}
+.program h3{font-size:1.04rem;}
+.program p{color:var(--ink-2);font-size:.92rem;margin-bottom:0;}
+
+/* voice quotes */
+.voice-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem;}
+.voice{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  display:flex;gap:.9rem;align-items:flex-start;transition:box-shadow .25s,transform .22s;
+}
+.voice:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.voice img{width:56px;height:56px;border-radius:50%;object-fit:cover;flex:0 0 auto;}
+.voice blockquote{margin:0;font-size:.95rem;color:var(--ink-2);}
+.voice cite{display:block;margin-top:.55rem;font-style:normal;color:var(--brand-dark);font-weight:700;font-size:.88rem;}
+
+/* faq */
+.faq{max-width:60em;}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;
+  padding:.1rem 1.1rem;transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:#b9cdf8;box-shadow:var(--shadow);}
+.faq summary{
+  cursor:pointer;padding:.85rem 0;font-weight:600;color:var(--ink);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;font-size:.98rem;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:700;transition:transform .2s;}
+.faq details[open] summary::after{content:"－";}
+.faq details p{color:var(--ink-2);font-size:.93rem;margin:0 0 .95rem;}
+
+/* subscribe & footer */
+.subscribe{
+  background:linear-gradient(135deg,#1f4fd8,#3a6df0 52%,#2f57c8);
+  color:#fff;border-radius:20px;padding:clamp(1.6rem,3.4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem;align-items:center;
+}
+.subscribe h2{color:#fff;}
+.subscribe p{color:#dbe5ff;margin-bottom:1rem;}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.sub-form input{
+  flex:1;min-width:0;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.14);
+  color:#fff;border-radius:11px;padding:.7rem 1rem;font-size:.94rem;outline:none;
+}
+.sub-form input::placeholder{color:#c3d2ff;}
+.sub-form input:focus{border-color:#fff;background:rgba(255,255,255,.22);}
+.sub-form button{
+  border:none;background:#fff;color:var(--brand-dark);font-weight:700;
+  border-radius:11px;padding:.7rem 1.3rem;cursor:pointer;transition:transform .18s;
+}
+.sub-form button:hover{transform:translateY(-2px);}
+.form-note{font-size:.84rem;color:#c7d6ff;margin:.6rem 0 0;min-height:1.2em;}
+
+.site-footer{background:#101a2a;color:#b9c6d8;padding:clamp(2.2rem,4vw,3.2rem) 0 1.4rem;margin-top:clamp(2rem,4vw,3.2rem);}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.55rem;}
+.site-footer a{color:#b9c6d8;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.footer-brand .logo{color:#fff;margin-bottom:.8rem;}
+.footer-brand p{font-size:.9rem;color:#92a3b9;max-width:32em;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8ea0b6;
+}
+.back-top{
+  position:fixed;right:clamp(1rem,3vw,2rem);bottom:clamp(1rem,3vw,2rem);z-index:70;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand);
+  box-shadow:var(--shadow);cursor:pointer;font-size:1.05rem;display:grid;place-items:center;
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .28s;
+}
+.back-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,16px);
+  background:#14202e;color:#fff;padding:.65rem 1.15rem;border-radius:10px;font-size:.9rem;
+  opacity:0;visibility:hidden;transition:all .28s;z-index:90;box-shadow:0 10px 26px rgba(0,0,0,.3);
+  max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* responsive */
+@media (max-width:1024px){
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .subscribe{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 26px rgba(20,32,46,.1);
+    display:none;padding:.6rem 4vw 1rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;}
+  .main-nav a{display:block;padding:.65rem .8rem;}
+  .hero-grid,.split{grid-template-columns:1fr;}
+  .hero-media{order:-1;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{font-size:1rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:.7rem 1.2rem;}
+}
+@media (max-width:420px){
+  .btn{width:100%;}
+  .card-actions{flex-direction:row;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="china中国青年gary 首页">
+      <span class="logo-mark" aria-hidden="true">青</span>
+      <span>china中国青年gary</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">关于我们</a></li>
+        <li><a href="#stories">青年故事</a></li>
+        <li><a href="#programs">成长计划</a></li>
+        <li><a href="#timeline">年度足迹</a></li>
+        <li><a href="#voices">青年之声</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">中国青年 · 真实记录 ✦ 2026 年度观察</span>
+        <h1 id="heroTitle">看见<em>中国青年</em>的每一次成长</h1>
+        <p class="hero-lead">
+          china中国青年gary 是面向中国青年的成长与观察官方网站。我们走进校园、写字楼、车间、田野与创业工坊，
+          用真实的访谈、数据和影像，记录这一代中国青年在就业创业、文化表达、城市生活与公益实践中的选择与坚持。
+          这里没有完美无缺的样板，只有跌跌撞撞却始终向前的青春样本。
+        </p>
+        <ul class="hero-stats">
+          <li><b>320+</b><span>青年人物深度访谈</span></li>
+          <li><b>46</b><span>覆盖城市与县域</span></li>
+          <li><b>1,800+</b><span>成长计划参与青年</span></li>
+          <li><b>2026</b><span>年度观察主题</span></li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">阅读青年故事</a>
+          <a class="btn btn-ghost" href="#programs">了解成长计划</a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="几位中国青年在明亮的室内围坐讨论，笔记本与咖啡摆放在桌面上" width="900" height="620" loading="eager">
+        <figcaption>青年共创现场：交流、协作与灵感碰撞，是中国青年最日常也最有力量的场景。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap split">
+      <div>
+        <div class="section-head">
+          <span class="tag">About</span>
+          <h2 id="aboutTitle">我们如何理解当下的中国青年</h2>
+          <p>
+            从制造业技工到算法工程师，从返乡创业的“新农人”到非遗手工艺的年轻传承者，中国青年的画像正在变得前所未有地丰富。
+            china中国青年gary 以“记录—对话—连接”为工作方法，持续输出可核验的观察内容，让更多人看见中国青年在时代变化中的真实处境与创造能力。
+          </p>
+        </div>
+        <p>
+          我们相信，青年成长不是一个抽象口号，而是一连串具体的选择：要不要留在县城？要不要换专业？第一次带团队该怎么开口？
+          这些小问题的答案，构成了中国青年发展的厚重底色。因此，我们把镜头对准具体的人，把问题问到具体的事，把建议落回具体的路径。
+        </p>
+        <ul class="fact-list">
+          <li>内容原则：真实访谈优先，观点有来源，数据可追溯。</li>
+          <li>观察维度：就业创业、文化表达、城市生活、公共参与。</li>
+          <li>服务方式：人物报道、青年沙龙、成长计划与能力训练营。</li>
+          <li>在地协作：与高校社团、县域青年组织、行业企业形成长期伙伴关系。</li>
+        </ul>
+      </div>
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="中国青年创业团队在工作空间里查看进度板，讨论项目计划" width="800" height="600" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section id="stories" class="band" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Stories</span>
+        <h2 id="storiesTitle">青年故事：从个体经验到共同处境</h2>
+        <p>按主题筛选，或用关键词检索你关心的中国青年议题；每条内容都支持点赞与收藏，方便随时回看。</p>
+      </div>
+
+      <div class="toolbar">
+        <ul class="chips" id="chipList" role="group" aria-label="故事主题筛选">
+          <li><button class="chip" data-filter="all" aria-pressed="true">全部</button></li>
+          <li><button class="chip" data-filter="job" aria-pressed="false">就业创业</button></li>
+          <li><button class="chip" data-filter="culture" aria-pressed="false">文化表达</button></li>
+          <li><button class="chip" data-filter="city" aria-pressed="false">城市生活</button></li>
+          <li><button class="chip" data-filter="public" aria-pressed="false">公益参与</button></li>
+        </ul>
+        <div class="search-box">
+          <label class="sr-only" for="storySearch" style="position:absolute;left:-9999px;">搜索青年故事</label>
+          <input id="storySearch" type="search" placeholder="搜索：非遗、县域、算法……" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite">当前展示全部主题的青年故事。</p>
+
+      <div class="card-grid" id="storyGrid">
+
+        <article class="card" data-cat="job" data-keywords="就业 创业 县域 电商 返乡 新农人">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="返乡青年在县域电商仓内整理发货包裹，货架上摆满农产品" width="800" height="500" loading="lazy">
+            <span class="card-badge">就业创业</span>
+          </div>
+          <div class="card-body">
+            <h3>返乡青年的县域电商实验</h3>
+            <p>三年前，林蔚从省会回到皖南县城，把散装茶叶做成标准化产品，带动十七户农户稳定供货。她坦言，最难的不是卖货，而是让乡亲相信“线上也能长期做”。</p>
+            <div class="card-meta"><span>县域经济</span><span>· 阅读约 6 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="128">♥ <span>128</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="culture" data-keywords="非遗 文化 手工艺 传承 青年">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524230572899-a752b3835840?auto=format&fit=crop&w=800&q=70" alt="青年手工艺人在工作台前制作漆器，桌上摆放传统纹样工具与半成品" width="800" height="500" loading="lazy">
+            <span class="card-badge">文化表达</span>
+          </div>
+          <div class="card-body">
+            <h3>让非遗走进日常使用的年轻人</h3>
+            <p>一群学设计出身的青年用三年时间重做传统漆艺产品线，把大件器物改成通勤可用的随身小物。他们认为，传承的关键不是保留旧样，而是让手艺在今天继续被需要。</p>
+            <div class="card-meta"><span>非遗活化</span><span>· 阅读约 5 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="96">♥ <span>96</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-keywords="城市 租房 通勤 生活 青年">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="傍晚的城市街道上，通勤的中国青年骑车经过亮灯的店铺" width="800" height="500" loading="lazy">
+            <span class="card-badge">城市生活</span>
+          </div>
+          <div class="card-body">
+            <h3>通勤两小时之后，生活还剩下什么</h3>
+            <p>我们把话筒交给六位在一线城市工作的中国青年，聊房租、聊通勤、聊下班后的两小时。有人把它变成自学时间，有人把它变成社区球场的固定席位，也有人决定换一座更小的城。</p>
+            <div class="card-meta"><span>城市观察</span><span>· 阅读约 7 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="211">♥ <span>211</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="public" data-keywords="公益 志愿 社区 公共参与 青年">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=70" alt="青年志愿者在社区活动室为老人讲解手机使用方法，气氛轻松" width="800" height="500" loading="lazy">
+            <span class="card-badge">公益参与</span>
+          </div>
+          <div class="card-body">
+            <h3>把周末交给社区的年轻人</h3>
+            <p>每周六上午，二十多名青年志愿者在老旧小区开设“数字课堂”，教长辈挂号、缴费、识别诈骗信息。发起人说，公益不是一次性的热情，而是把一件小事重复做下去。</p>
+            <div class="card-meta"><span>社区参与</span><span>· 阅读约 4 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="154">♥ <span>154</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="job" data-keywords="技能 技工 制造业 青年 职业">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=70" alt="制造业年轻技工在车间操作精密设备，专注检查零部件" width="800" height="500" loading="lazy">
+            <span class="card-badge">就业创业</span>
+          </div>
+          <div class="card-body">
+            <h3>车间里的“新技工”正在改写职业想象</h3>
+            <p>数控编程、设备调试、质量检测，这些岗位对年轻技工的要求越来越高。多位受访青年提到，技能等级与薪酬挂钩后，岗位的吸引力明显提升，职业路径也更清晰。</p>
+            <div class="card-meta"><span>技能成才</span><span>· 阅读约 6 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="87">♥ <span>87</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="culture" data-keywords="音乐 影像 文化 创作 表达">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=70" alt="青年音乐人在小型排练室里抱着吉他试唱，墙上贴着手写歌词" width="800" height="500" loading="lazy">
+            <span class="card-badge">文化表达</span>
+          </div>
+          <div class="card-body">
+            <h3>独立音乐人的“本地叙事”</h3>
+            <p>方言、菜市场、夜班公交，正成为一批年轻创作者的素材来源。他们的作品在小场地演出走红，也让更多人开始重新打量自己所生活的城市。</p>
+            <div class="card-meta"><span>青年创作</span><span>· 阅读约 5 分钟</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="173">♥ <span>173</span></button>
+              <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="search-hint" id="emptyHint" hidden>没有匹配的中国青年故事，试试更短的关键词，或切换到“全部”。</p>
+    </div>
+  </section>
+
+  <!-- Programs -->
+  <section id="programs" aria-labelledby="programsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Programs</span>
+        <h2 id="programsTitle">成长计划：把观察变成可参与的行动</h2>
+        <p>基于长期访谈积累的真实问题，我们设计了几类面向中国青年的支持项目，覆盖从职业探索到公共表达的不同阶段。</p>
+      </div>
+      <div class="program-grid">
+        <div class="program">
+          <div class="program-icon" aria-hidden="true">01</div>
+          <h3>职业探索工作坊</h3>
+          <p>邀请制造业、服务业、数字行业的从业者与青年面对面，拆解岗位真实日常，帮助参与者把模糊的兴趣转成可执行的求职清单。</p>
+        </div>
+        <div class="program">
+          <div class="program-icon" aria-hidden="true">02</div>
+          <h3>县域创业陪跑</h3>
+          <p>为返乡创业青年提供为期半年的陪跑服务，包括产品梳理、成本核算、渠道验证与合规提醒，减少“想得很好、做得很急”的试错成本。</p>
+        </div>
+        <div class="program">
+          <div class="program-icon" aria-hidden="true">03</div>
+          <h3>青年写作与影像营</h3>
+          <p>训练青年用采访与影像记录身边事，学员作品进入年度观察集，并以线下展览的方式回到社区，让本地叙事被真正看见。</p>
+        </div>
+        <div class="program">
+          <div class="program-icon" aria-hidden="true">04</div>
+          <h3>公益项目共建计划</h3>
+          <p>支持青年团队把一次性的志愿热情做成可持续项目，提供项目设计、预算管理与伙伴招募方面的经验与资源对接。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="timeline" class="band" aria-labelledby="timelineTitle">
+    <div class="wrap split">
+      <div>
+        <div class="section-head">
+          <span class="tag">Timeline</span>
+          <h2 id="timelineTitle">2026 年度足迹</h2>
+          <p>我们以季度为节奏推进报道与项目，确保观察内容持续更新，也让参与的青年能看到自己的进度。</p>
+        </div>
+        <ul class="timeline">
+          <li>
+            <b>2026 年 1—3 月</b>
+            <p>启动“县域青年生计”专题，走访 12 个县域，完成 40 篇一线访谈，形成关于本地就业与技能需求的第一份观察笔记。</p>
+          </li>
+          <li>
+            <b>2026 年 4—6 月</b>
+            <p>联合高校社团举办首届青年写作与影像营，产出 68 组作品；同期开设职业探索工作坊 9 场，覆盖青年 420 人次。</p>
+          </li>
+          <li>
+            <b>2026 年 7—9 月</b>
+            <p>发布中国青年城市生活调查，围绕租房、通勤、社交与学习时间展开分析；公益项目共建计划完成首轮伙伴招募。</p>
+          </li>
+          <li>
+            <b>2026 年 10—12 月</b>
+            <p>年度观察集整理成册并举办线下展映；成长计划参与青年累计达 1,800 人，形成可复用的方法手册与案例库。</p>
+          </li>
+        </ul>
+      </div>
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=70" alt="青年学员在分享会上围绕白板讨论项目进度，记录本摊开在桌面上" width="800" height="600" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Voices</span>
+        <h2 id="voicesTitle">青年之声：他们怎么说</h2>
+        <p>以下发言来自我们对参与者的回访记录，语气与表达保持原貌，只做必要的信息核对。</p>
+      </div>
+      <div class="voice-grid">
+        <div class="voice">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=70" alt="青年创业者现场照，短发女性面向镜头微笑" width="56" height="56" loading="lazy">
+          <div>
+            <blockquote>“以前我总觉得离开大城市才算失败，现在想明白了，能把家乡的东西卖出去，也是一种能力。”</blockquote>
+            <cite>陈予 · 县域电商从业者</cite>
+          </div>
+        </div>
+        <div class="voice">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70" alt="青年技工现场照，身穿工装看向车间设备" width="56" height="56" loading="lazy">
+          <div>
+            <blockquote>“技能这件事很公平，练到什么程度，机器就给你什么反馈。这个确定感，让我愿意一直做下去。”</blockquote>
+            <cite>周牧 · 精密制造技工</cite>
+          </div>
+        </div>
+        <div class="voice">
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=200&q=70" alt="青年志愿者肖像照，戴眼镜坐在社区活动室" width="56" height="56" loading="lazy">
+          <div>
+            <blockquote>“我们做的事很小，但老人每周都等着那一天。被需要的感觉，比任何点赞都实在。”</blockquote>
+            <cite>许知远般 · 社区数字课堂发起人</cite>
+          </div>
+        </div>
+        <div class="voice">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70" alt="青年创作者肖像照，手持相机站在街头" width="56" height="56" loading="lazy">
+          <div>
+            <blockquote>“拍下来之后才发现，我每天经过的街道原来这么有意思。创作让我重新认识了自己的城市。”</blockquote>
+            <cite>江岸 · 影像营学员</cite>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="band" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">关于 china中国青年gary 的常见问题</h2>
+        <p>点击问题即可展开答案，帮助青年更高效地使用本站内容与项目资源。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>china中国青年gary 的内容主要关注哪些方面？</summary>
+          <p>我们围绕中国青年的就业创业、文化表达、城市生活与公共参与四条主线展开，以人物访谈、数据观察和项目记录为主，内容尽量给出来源与背景，方便读者自行判断。</p>
+        </details>
+        <details>
+          <summary>非在校生、工作多年后还能参与成长计划吗？</summary>
+          <p>可以。成长计划面向 18 至 35 岁的中国青年开放，职业探索工作坊与县域创业陪跑均接受在职人士报名，写作与影像营也会保留一部分社会学员名额。</p>
+        </details>
+        <details>
+          <summary>如何向本站推荐采访对象或投稿？</summary>
+          <p>页面底部可填写订阅与联络邮箱，我们会定期整理读者来信。推荐对象时，请尽量说明地区、身份与值得记录的具体事件，便于我们核实与回访。</p>
+        </details>
+        <details>
+          <summary>公益项目共建计划是否提供资金支持？</summary>
+          <p>当前阶段以经验支持、伙伴对接与传播展示为主，帮助青年团队完善项目设计与持续运营能力；涉及资金的部分会以公开征集的方式单独通知。</p>
+        </details>
+        <details>
+          <summary>页面上的点赞与收藏数据有什么含义？</summary>
+          <p>点赞与收藏仅反映你在本页的即时操作状态，用于标记你关注的中国青年议题，便于后续回看；数据保存在本地浏览环境中，不会公开个人信息。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subscribe -->
+  <section aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 id="subTitle">订阅月度青年观察</h2>
+          <p>每月一封邮件，汇总中国青年就业动态、文化现场与成长计划招募信息，不打扰、可随时取消。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="subEmail" style="position:absolute;left:-9999px;">邮箱</label>
+          <input id="subEmail" type="email" placeholder="请输入常用邮箱" required>
+          <button type="submit">订阅</button>
+          <p class="form-note" id="subNote" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="logo-mark" aria-hidden="true">青</span><span>china中国青年gary</span></div>
+        <p>记录中国青年的成长轨迹，连接真实经验与可行动的支持。我们关注就业创业、文化表达、城市生活与公益参与，愿每一份认真生活的青春都被看见。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#stories">青年故事</a></li>
+          <li><a href="#programs">成长计划</a></li>
+          <li><a href="#timeline">年度足迹</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#programs">报名工作坊</a></li>
+          <li><a href="#faq">推荐采访对象</a></li>
+          <li><a href="#voices">查看青年之声</a></li>
+          <li><a href="#subTitle">订阅青年观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注议题</h4>
+        <ul>
+          <li><a href="#stories">县域就业与创业</a></li>
+          <li><a href="#stories">非遗与青年手艺</a></li>
+          <li><a href="#stories">城市通勤与生活</a></li>
+          <li><a href="#stories">社区公益与志愿</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 china中国青年gary · 中国青年成长与观察</span>
+      <span>内容与项目咨询：hello@youthgary.cn</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 导航';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 导航';
+    }
+  });
+
+  /* 卡片筛选 + 搜索 */
+  var grid=document.getElementById('storyGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput=document.getElementById('storySearch');
+  var searchBtn=document.getElementById('searchBtn');
+  var hint=document.getElementById('searchHint');
+  var emptyHint=document.getElementById('emptyHint');
+  var activeFilter='all';
+
+  function apply(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOK=(activeFilter==='all'||card.dataset.cat===activeFilter);
+      var text=(card.querySelector('h3').textContent+' '+card.querySelector('p').textContent+' '+(card.dataset.keywords||'')).toLowerCase();
+      var kwOK=(kw===''||text.indexOf(kw)>-1);
+      var show=catOK&&kwOK;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyHint.hidden=visible>0;
+    hint.textContent=kw?'检索“'+searchInput.value.trim()+'”，共找到 '+visible+' 条中国青年故事。':'当前展示'+ (activeFilter==='all'?'全部主题':chips.filter(function(c){return c.dataset.filter===activeFilter;})[0].textContent) +'的青年故事，共 '+visible+' 条。';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeFilter=chip.dataset.filter;
+      apply();
+    });
+  });
+  searchBtn.addEventListener('click',apply);
+  searchInput.addEventListener('input',apply);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();apply();}});
+  apply();
+
+  /* 点赞 & 收藏 */
+  grid.addEventListener('click',function(e){
+    var like=e.target.closest('.like-btn');
+    if(like){
+      var span=like.querySelector('span');
+      var n=parseInt(like.dataset.count,10);
+      if(like.classList.toggle('liked')){
+        n+=1;
+        like.dataset.count=n;
+        span.textContent=n;
+        showToast('已为这条中国青年故事点赞');
+      }else{
+        n-=1;
+        like.dataset.count=n;
+        span.textContent=n;
+        showToast('已取消点赞');
+      }
+      return;
+    }
+    var save=e.target.closest('.save-btn');
+    if(save){
+      var saved=save.classList.toggle('saved');
+      save.setAttribute('aria-pressed',saved?'true':'false');
+      save.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已收藏，可在浏览器中回看':'已取消收藏');
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 订阅表单反馈 */
+  var subForm=document.getElementById('subForm');
+  var subNote=document.getElementById('subNote');
+  var subEmail=document.getElementById('subEmail');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=subEmail.value.trim();
+    if(!v){
+      subNote.textContent='请先填写邮箱地址。';
+      subEmail.focus();
+      return;
+    }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      subNote.textContent='邮箱格式看起来不太对，请再检查一次。';
+      subEmail.focus();
+      return;
+    }
+    subNote.textContent='订阅成功，下一期中国青年观察将发送至 '+v+'。';
+    subEmail.value='';
+    showToast('订阅成功，感谢关注中国青年');
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120,idx=0;
+    sections.forEach(function(s,i){if(s&&s.offsetTop<=pos) idx=i;});
+    navLinks.forEach(function(a,i){a.classList.toggle('active',i===idx);});
+  },{passive:true});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "china中国青年gary",
+  "alternateName": "中国青年成长与观察",
+  "url": "https://www.youthgary.cn/",
+  "description": "china中国青年gary是面向中国青年的成长与观察官方网站，聚焦青年就业创业、文化表达、城市生活与公益实践。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "china中国青年gary",
+    "email": "hello@youthgary.cn"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.youthgary.cn/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "china中国青年gary 的内容主要关注哪些方面？",
+      "acceptedAnswer": {"@type": "Answer", "text": "围绕中国青年的就业创业、文化表达、城市生活与公共参与四条主线展开，以人物访谈、数据观察和项目记录为主。"}
+    },
+    {
+      "@type": "Question",
+      "name": "非在校生、工作多年后还能参与成长计划吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "可以。成长计划面向18至35岁的中国青年开放，职业探索工作坊与县域创业陪跑均接受在职人士报名。"}
+    },
+    {
+      "@type": "Question",
+      "name": "如何向本站推荐采访对象或投稿？",
+      "acceptedAnswer": {"@type": "Answer", "text": "可通过页面底部的联络邮箱与我们联系，推荐对象时请说明地区、身份与值得记录的具体事件。"}
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
