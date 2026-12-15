@@ -1,0 +1,743 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>176免费精品综合_精品内容聚合平台_资源导航与更新指南</title>
+<meta name="description" content="176免费精品综合是面向影音与资讯爱好者的精品内容聚合站，提供清晰分类导航、每日更新清单与实用筛选工具，帮你快速找到所需精品资源。">
+<meta name="keywords" content="176免费精品综合,精品内容聚合,资源导航,每日更新,分类筛选">
+<meta name="author" content="176免费精品综合">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#0b4bb8;
+  --brand-soft:#e8f1ff;
+  --accent:#12b5a6;
+  --accent-soft:#e2faf6;
+  --ink:#14213d;
+  --ink-2:#3a4a6b;
+  --line:#dbe4f0;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(20,33,61,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid rgba(31,111,235,.45);outline-offset:2px}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:66px}
+.logo{
+  font-size:1.16rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo .dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);display:inline-block;box-shadow:0 0 0 4px var(--accent-soft)}
+.nav{margin-left:auto}
+.nav ul{list-style:none;display:flex;gap:.4rem;margin:0;padding:0}
+.nav a{
+  display:block;padding:.42rem .72rem;border-radius:9px;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);color:var(--brand-dark);
+  border:1px solid var(--line);border-radius:10px;padding:.42rem .7rem;font-size:1.05rem;cursor:pointer;
+}
+
+/* Hero */
+.hero{
+  background:linear-gradient(160deg,#0d3b84 0%,#1f6feb 58%,#12b5a6 130%);
+  color:#fff;padding:3.4rem 0 3.2rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% 40%;height:420px;
+  background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.22),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.65rem,3.4vw,2.5rem);line-height:1.3;margin:.2rem 0 .8rem;letter-spacing:.5px}
+.hero p{color:rgba(255,255,255,.92);font-size:1.02rem;margin:0 0 1.3rem;max-width:38rem}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);
+  padding:.22rem .7rem;border-radius:999px;font-size:.82rem;letter-spacing:.6px;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.68rem 1.35rem;border-radius:11px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.96rem;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 8px 22px rgba(3,25,63,.28)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.62)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.btn-accent{background:var(--accent);color:#06322e}
+.btn-accent:hover{transform:translateY(-2px);text-decoration:none}
+
+.search-card{
+  background:rgba(255,255,255,.96);color:var(--ink);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:0 18px 44px rgba(4,24,58,.3);
+}
+.search-card h2{font-size:1rem;margin:0 0 .7rem;color:var(--ink-2)}
+.search-row{display:flex;gap:.5rem}
+.search-row input{
+  flex:1;min-width:0;padding:.62rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:#fbfdff;color:var(--ink);
+}
+.search-row button{
+  background:var(--brand);color:#fff;border:none;border-radius:10px;padding:.62rem 1.05rem;
+  font-weight:700;cursor:pointer;font-size:.95rem;transition:background .2s;
+}
+.search-row button:hover{background:var(--brand-dark)}
+.search-hint{font-size:.82rem;color:#6b7a94;margin:.55rem 0 0;min-height:1.2em}
+
+/* Sections */
+main{display:block}
+section{padding:3.1rem 0}
+.sec-head{max-width:50rem;margin-bottom:1.6rem}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.8rem);margin:.1rem 0 .5rem;letter-spacing:.4px}
+.sec-head p{margin:0;color:var(--ink-2)}
+.eyebrow{color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:1.4px;text-transform:uppercase}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:0 4px 14px rgba(20,33,61,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c1d4ee}
+.card h3{font-size:1.06rem;margin:.1rem 0 .5rem}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .tag{
+  display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand-dark);
+  background:var(--brand-soft);border-radius:6px;padding:.1rem .5rem;margin-bottom:.6rem;
+}
+.card-meta{display:flex;align-items:center;gap:.7rem;margin-top:.9rem;flex-wrap:wrap}
+.like-btn,.fav-btn,.copy-btn,.share-btn{
+  background:#f2f6fc;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .78rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;font-weight:600;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.like-btn:hover,.fav-btn:hover,.copy-btn:hover,.share-btn:hover{background:var(--brand-soft);color:var(--brand-dark);transform:translateY(-1px)}
+.like-btn.liked{background:#ffe9ec;border-color:#ffc4cd;color:#c21f3a}
+.fav-btn.faved{background:var(--accent-soft);border-color:#9de7dd;color:#0a7d72}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.34rem .9rem;
+  font-size:.88rem;color:var(--ink-2);cursor:pointer;font-weight:600;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* about split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.4rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem;text-align:center}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.3}
+.stat span{font-size:.84rem;color:#6b7a94}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;position:relative}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-14px;left:1.1rem;width:30px;height:30px;border-radius:50%;
+  background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;
+  font-weight:800;font-size:.9rem;box-shadow:0 6px 14px rgba(31,111,235,.35);
+}
+.step h3{margin:.7rem 0 .4rem;font-size:1rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:.95rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f7faff}
+.faq-q .arrow{color:var(--brand);transition:transform .25s;font-size:.9rem}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.94rem;border-top:1px solid var(--line);padding-top:.9rem}
+.faq-item.open .faq-a{display:block}
+
+/* newsletter / comment */
+.panel{background:linear-gradient(135deg,#0d3b84,#1f6feb);color:#fff;border-radius:18px;padding:2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center}
+.panel h2{margin:.1rem 0 .6rem;font-size:1.5rem}
+.panel p{margin:0;color:rgba(255,255,255,.9);font-size:.96rem}
+.sub-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.sub-form input{flex:1;min-width:190px;padding:.68rem .85rem;border-radius:10px;border:none;font-size:.95rem}
+.feedback{margin-top:.7rem;font-size:.86rem;color:#d6f7f1;min-height:1.2em}
+
+/* footer */
+footer{background:#0b1c3a;color:#c9d6ec;padding:2.6rem 0 1.6rem;margin-top:2.5rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.45rem}
+footer a{color:#c9d6ec;font-size:.9rem}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.84rem;color:#96a9c9}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#0b1c3a;color:#fff;padding:.6rem 1.15rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(31,111,235,.38);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr);row-gap:1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+}
+@media (max-width:768px){
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 1.1rem 1rem;box-shadow:var(--shadow)}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.6rem .7rem}
+  .nav-toggle{display:block}
+  .grid-3,.grid-4,.steps{grid-template-columns:1fr}
+  .steps{row-gap:1.7rem}
+  .split,.panel{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  section{padding:2.3rem 0}
+  .hero{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .search-row{flex-direction:column}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"176免费精品综合",
+  "url":"https://www.example.com/",
+  "description":"176免费精品综合是面向影音与资讯爱好者的精品内容聚合站，提供清晰分类导航、每日更新清单与实用筛选工具。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"176免费精品综合",
+    "url":"https://www.example.com/"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>176免费精品综合</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">平台概览</a></li>
+        <li><a href="#collections">精品合集</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#quality">内容标准</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#subscribe">订阅更新</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">每日更新 · 分类清晰 · 体验稳定</span>
+        <h1>176免费精品综合：为你整理的精品内容聚合平台</h1>
+        <p>176免费精品综合把分散在各处的精品内容重新梳理成清晰目录，覆盖热门合集、主题专栏与实用工具入口。打开即用，筛选简单，更新节奏稳定，适合想要快速找到内容的人。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#collections">浏览精品合集</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指南</a>
+        </div>
+      </div>
+      <aside class="search-card" aria-label="内容搜索">
+        <h2>站内搜索：输入关键词快速定位</h2>
+        <form class="search-row" id="searchForm" role="search">
+          <input type="search" id="searchInput" placeholder="例如：影音、榜单、专栏、工具" aria-label="搜索关键词">
+          <button type="submit">搜索</button>
+        </form>
+        <p class="search-hint" id="searchHint">支持按标题与标签实时过滤，下方合集卡片会自动筛选。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Overview -->
+  <section id="overview" class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Platform Overview</span>
+      <h2>关于176免费精品综合</h2>
+      <p>我们不做堆量，而是把精品内容整理成可检索、可筛选、可追溯的目录。下面这些数字反映了平台的维护节奏与内容覆盖范围。</p>
+    </div>
+    <div class="split">
+      <figure>
+        <img src="https://picsum.photos/seed/site176-cover/900/620" width="900" height="620" alt="176免费精品综合平台首页展示的精品内容聚合界面与分类导航示意" loading="lazy">
+      </figure>
+      <div>
+        <h3>以目录思维整理内容，以阅读体验服务用户</h3>
+        <p>176免费精品综合从建立之初就坚持一个原则：让每一次访问都能在三十秒内找到目标。我们把内容按主题、热度、更新时间和适用场景交叉归类，每个条目都附带简短说明与直达入口，避免在层层跳转中浪费时间。</p>
+        <p>平台每天完成一次例行巡检，清理失效条目、补充新一批精品内容，并对热门专题做二次编排。无论你关注的是影音合集、专题榜单还是实用工具，都能在这里找到成体系的入口。</p>
+        <div class="stats">
+          <div class="stat"><strong>6</strong><span>大内容主题分区</span></div>
+          <div class="stat"><strong>每日</strong><span>一次例行更新巡检</span></div>
+          <div class="stat"><strong>30秒</strong><span>平均定位所需内容</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collections -->
+  <section id="collections" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Premium Collections</span>
+        <h2>今日精品合集</h2>
+        <p>以下条目由编辑人工核对后上架，按主题打标签。你可以用上方标签筛选，也可以直接使用页首搜索框；点赞与收藏会即时反映你的选择。</p>
+      </div>
+
+      <div class="chips" id="chipBar" role="tablist" aria-label="内容标签筛选">
+        <button class="chip active" data-tag="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-tag="影音" role="tab" aria-selected="false">影音</button>
+        <button class="chip" data-tag="榜单" role="tab" aria-selected="false">榜单</button>
+        <button class="chip" data-tag="专栏" role="tab" aria-selected="false">专栏</button>
+        <button class="chip" data-tag="工具" role="tab" aria-selected="false">工具</button>
+        <button class="chip" data-tag="资讯" role="tab" aria-selected="false">资讯</button>
+      </div>
+
+      <div class="grid-3" id="cardGrid">
+
+        <article class="card" data-tags="影音 榜单" data-title="年度高分影音合集精选推荐专区">
+          <span class="tag">影音榜单</span>
+          <h3>年度高分影音合集</h3>
+          <p>按评分与口碑双维度整理的影音条目，覆盖剧情、纪实与视觉特辑，每一条都给出时长、画质说明和适配设备建议，方便快速决策。</p>
+          <div class="card-meta">
+            <button class="like-btn" data-count="128">♥ 128</button>
+            <button class="fav-btn">☆ 收藏</button>
+            <button class="copy-btn" data-link="https://www.example.com/#collections">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="专栏 资讯" data-title="每周深度专栏与观察报告汇总">
+          <span class="tag">深度专栏</span>
+          <h3>每周深度专栏汇总</h3>
+          <p>由平台编辑主笔的观察栏目，围绕内容生态、更新机制与用户习惯展开分析，每周固定更新，配有数据图表与结论提要。</p>
+          <div class="card-meta">
+            <button class="like-btn" data-count="96">♥ 96</button>
+            <button class="fav-btn">☆ 收藏</button>
+            <button class="copy-btn" data-link="https://www.example.com/#collections">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="工具 资讯" data-title="实用效率工具与筛选器导航合集">
+          <span class="tag">实用工具</span>
+          <h3>实用效率工具导航</h3>
+          <p>整理常用筛选、检索与整理类工具入口，标注是否需要注册以及限流策略，帮助你把内容管理流程压缩到最短路径。</p>
+          <div class="card-meta">
+            <button class="like-btn" data-count="154">♥ 154</button>
+            <button class="fav-btn">☆ 收藏</button>
+            <button class="copy-btn" data-link="https://www.example.com/#collections">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="榜单 资讯" data-title="实时热度榜单与趋势条目跟踪">
+          <span class="tag">实时榜单</span>
+          <h3>实时热度榜单跟踪</h3>
+          <p>以小时为粒度统计各分区的热度变化，用折线与排名变化标识新晋与回落条目，适合关注趋势变化节奏的用户。</p>
+          <div class="card-meta">
+            <button class="like-btn" data-count="87">♥ 87</button>
+            <button class="fav-btn">☆ 收藏</button>
+            <button class="copy-btn" data-link="https://www.example.com/#collections">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="影音 专栏" data-title="主题专题编排与观看清单推荐">
+          <span class="tag">主题专题</span>
+          <h3>主题专题编排</h3>
+          <p>围绕单一主题串联多个条目，提供观看顺序建议与补充分支，适合希望系统性地逛完一个主题的使用者。</p>
+          <div class="card-meta">
+            <button class="like-btn" data-count="73">♥ 73</button>
+            <button class="fav-btn">☆ 收藏</button>
+            <button class="copy-btn" data-link="https://www.example.com/#collections">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="工具 榜单" data-title="检索与筛选技巧工具箱合集">
+          <span class="tag">筛选技巧</span>
+          <h3>检索与筛选技巧箱</h3>
+          <p>收录站内可用的组合筛选方法与快捷键说明，包含多标签交叉过滤、关键词别名匹配等实用技巧，降低检索成本。</p>
+          <div class="card-meta">
+            <button class="like-btn" data-count="61">♥ 61</button>
+            <button class="fav-btn">☆ 收藏</button>
+            <button class="copy-btn" data-link="https://www.example.com/#collections">复制链接</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">How To Use</span>
+      <h2>四步用顺176免费精品综合</h2>
+      <p>下面四步对应平台的核心使用路径，从进入首页到建立自己的收藏，全程不需要注册账号。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>先看合集</h3>
+        <p>首页的精品合集区按主题分组，先浏览标题与标签，快速判断是否与你的需求匹配。</p>
+      </div>
+      <div class="step">
+        <h3>再筛选标签</h3>
+        <p>点击标签条可即时过滤卡片，想精确一些就把关键词输入搜索框，结果会同步缩小。</p>
+      </div>
+      <div class="step">
+        <h3>标记喜欢的内容</h3>
+        <p>点赞与收藏会在当前页面留下明显状态，方便你之后回看哪些条目已经确认过。</p>
+      </div>
+      <div class="step">
+        <h3>订阅更新提醒</h3>
+        <p>填写邮箱即可接收每日精选摘要，无需登录，也支持随时退订。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quality -->
+  <section id="quality" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Quality Standards</span>
+        <h2>内容标准与维护机制</h2>
+        <p>精品的前提是可验证和可维护。176免费精品综合为每一个条目设定统一的收录门槛，并按固定节奏复核。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">收录门槛</span>
+          <h3>三重核验后上架</h3>
+          <p>条目需通过入口有效性、内容描述一致性、分类归属准确性三项检查，任一项不达标即退回补充，避免出现名不副实的情况。</p>
+        </article>
+        <article class="card">
+          <span class="tag">更新节奏</span>
+          <h3>每日巡检与周度复盘</h3>
+          <p>每天对失效入口进行清理，每周对专题编排做一次整体复盘，把长期高热条目提到更靠前的位置，缩短查找路径。</p>
+        </article>
+        <article class="card">
+          <span class="tag">体验保障</span>
+          <h3>移动优先与可读性优先</h3>
+          <p>页面在手机、平板与桌面端均采用流式布局，正文行宽与字号随视口调整，图片使用响应式加载，弱网环境下也能顺利阅读。</p>
+        </article>
+        <article class="card">
+          <span class="tag">内容边界</span>
+          <h3>只做合规可用内容</h3>
+          <p>平台对收录范围设有明确边界，仅保留具有正当用途与公开可访问入口的内容，并对涉嫌侵权的条目即时下线。</p>
+        </article>
+        <article class="card">
+          <span class="tag">用户反馈</span>
+          <h3>反馈通道当日响应</h3>
+          <p>通过页面底部的反馈入口提交的问题，通常在当日完成初核。用户指出的失效条目会在下一次巡检中优先处理。</p>
+        </article>
+        <article class="card">
+          <span class="tag">数据说明</span>
+          <h3>统计口径公开透明</h3>
+          <p>热度、更新次数等指标均注明统计口径与刷新频率，避免因口径不明导致误读，也便于用户判断数据的参考价值。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>常见问题解答</h2>
+      <p>关于账号、更新、收藏与反馈的常见疑问集中在这里，点击问题即可展开查看。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q">176免费精品综合需要注册登录才能使用吗？<span class="arrow">▾</span></button>
+        <div class="faq-a">不需要。所有目录浏览、标签筛选与关键词搜索功能都无需登录即可使用。点赞与收藏状态保存在当前浏览器中，清除缓存后会重置，因此更建议把常用条目自行记录一份。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">平台的内容多久更新一次？<span class="arrow">▾</span></button>
+        <div class="faq-a">主体目录每天完成一次巡检更新，主题专题与专栏内容通常按周更新。热度榜单按小时刷新，因此你在同一天的不同时段查看，排名可能略有差异。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">搜索框支持哪些类型的查询？<span class="arrow">▾</span></button>
+        <div class="faq-a">目前支持标题关键词与标签名称的模糊匹配，输入后下方合集卡片会即时过滤。若输入内容没有匹配结果，页面会明确提示，并建议你换用更短或更通用的词。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">发现条目入口失效怎么办？<span class="arrow">▾</span></button>
+        <div class="faq-a">可以在订阅区下方反馈入口提交问题，写明条目名称与大致的失效表现即可。平台会在下一次巡检中优先复核该条目，并用新入口替换或直接下线。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">订阅更新邮箱会被用于其他用途吗？<span class="arrow">▾</span></button>
+        <div class="faq-a">不会。邮箱仅用于发送每日精选摘要，不做二次分发，也不与其他数据合并使用。每封邮件底部都提供退订入口，退订后立即生效。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subscribe -->
+  <section id="subscribe" class="wrap">
+    <div class="panel">
+      <div>
+        <h2>订阅每日精品摘要</h2>
+        <p>每天一封简短邮件，列出当日新增与热度上升的条目，不夹带广告。填写邮箱即可加入，随时可以退订。</p>
+      </div>
+      <div>
+        <form class="sub-form" id="subForm">
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱" aria-label="订阅邮箱" required>
+          <button type="submit" class="btn btn-accent">立即订阅</button>
+        </form>
+        <p class="feedback" id="subFeedback" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>176免费精品综合</h3>
+        <p style="font-size:.9rem;color:#a9bcda;margin:0">一个以目录思维整理精品内容的聚合平台，提供分类导航、每日更新与实用筛选工具，让查找内容这件事变得简单可靠。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#overview">平台概览</a></li>
+          <li><a href="#collections">精品合集</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#quality">内容标准</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">订阅更新</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容专题</h3>
+        <ul>
+          <li><a href="#collections">影音合集</a></li>
+          <li><a href="#collections">榜单跟踪</a></li>
+          <li><a href="#collections">深度专栏</a></li>
+          <li><a href="#collections">工具导航</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 176免费精品综合 · 内容聚合与导航服务</span>
+      <span>更新日期：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var activeTag = 'all';
+  function filterCards(){
+    var kw = (document.getElementById('searchInput').value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var matchTag = (activeTag === 'all') || tags.indexOf(activeTag) !== -1;
+      var matchKw = !kw || title.indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var hint = document.getElementById('searchHint');
+    if(kw || activeTag !== 'all'){
+      hint.textContent = visible > 0 ? ('已筛选，共找到 ' + visible + ' 条相关合集。') : '没有匹配的合集，请换一个更通用的关键词再试试。';
+    } else {
+      hint.textContent = '支持按标题与标签实时过滤，下方合集卡片会自动筛选。';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      activeTag = chip.getAttribute('data-tag');
+      filterCards();
+    });
+  });
+
+  /* 搜索 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    filterCards();
+    document.getElementById('collections').scrollIntoView({behavior:'smooth'});
+  });
+  searchInput.addEventListener('input', filterCards);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.textContent = liked ? ('♥ ' + (base + 1)) : ('♥ ' + base);
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-link') || window.location.href;
+      function done(){
+        btn.textContent = '✓ 已复制';
+        showToast('链接已复制到剪贴板');
+        setTimeout(function(){ btn.textContent = '复制链接'; }, 1800);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = link; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); done(); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){ i.classList.remove('open'); });
+      if(!isOpen) item.classList.add('open');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subFeedback = document.getElementById('subFeedback');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      subFeedback.textContent = '邮箱格式看起来不太对，请检查后再提交。';
+      return;
+    }
+    subFeedback.textContent = '订阅成功，每日精选摘要将发送至 ' + val + '。';
+    showToast('订阅成功');
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
